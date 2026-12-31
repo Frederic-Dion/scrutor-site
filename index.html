@@ -80,6 +80,10 @@ nav.links a:hover { color: var(--ink); }
 .lang button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 @media (max-width: 760px) { nav.links { display: none; } .lang { margin-left: auto; } .brand small { display: none; } }
 
+a.client { font-family: var(--font-display); font-weight: 700; font-size: 15px; text-decoration: none; white-space: nowrap; color: var(--ink); border: 1.5px solid var(--ink); border-radius: 6px; padding: 5px 12px; }
+a.client:hover { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 760px) { a.client { margin-left: auto; font-size: 14px; padding: 5px 9px; } header.top .wrap { gap: 10px; } a.client + .lang { margin-left: 0; } }
+
 /* hero */
 .hero .wrap { display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; padding-block: 64px 56px; align-items: center; }
 .hero .copy { min-width: 0; }
@@ -190,6 +194,7 @@ footer em { font-style: normal; color: var(--ink); }
       <a href="#about"><span class="en">About</span><span class="fr">Profil</span></a>
       <a href="#contact"><span class="en">Contact</span><span class="fr">Contact</span></a>
     </nav>
+    <a class="client" href="https://scrutor-app.netlify.app" target="_blank" rel="noopener"><span class="en">Client login</span><span class="fr">Espace client</span></a>
     <div class="lang" role="group" aria-label="Language / Langue">
       <button type="button" id="btnEn" aria-pressed="true">EN</button>
       <button type="button" id="btnFr" aria-pressed="false">FR</button>
