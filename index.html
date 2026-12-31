@@ -83,6 +83,10 @@ nav.links a:hover { color: var(--ink); }
 a.client { font-family: var(--font-display); font-weight: 700; font-size: 15px; text-decoration: none; white-space: nowrap; color: var(--ink); border: 1.5px solid var(--ink); border-radius: 6px; padding: 5px 12px; }
 a.client:hover { border-color: var(--accent); color: var(--accent); }
 @media (max-width: 760px) { a.client { margin-left: auto; font-size: 14px; padding: 5px 9px; } header.top .wrap { gap: 10px; } a.client + .lang { margin-left: 0; } }
+a.client, a.client + .lang { flex-shrink: 0; }
+@media (max-width: 1000px) { .brand small { display: none; } }
+@media (min-width: 761px) and (max-width: 860px) { header.top .wrap { gap: 14px; } nav.links { gap: 14px; } }
+@media (max-width: 360px) { a.client { font-size: 12px; padding: 5px 6px; } .lang button { padding: 4px 8px; } }
 
 /* hero */
 .hero .wrap { display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; padding-block: 64px 56px; align-items: center; }
